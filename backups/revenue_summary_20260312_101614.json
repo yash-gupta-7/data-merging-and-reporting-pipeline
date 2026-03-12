@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "files_processed": 3,
+    "total_rows": 9,
+    "total_revenue": 27100.0,
+    "generated_at": "2026-03-12T10:15:07"
+  },
+  "revenue_by_product": {
+    "Monitor": 1500.0,
+    "Headphones": 1200.0,
+    "Mouse": 1750.0,
+    "Laptop": 20400.0,
+    "Keyboard": 2250.0
+  }
+}
